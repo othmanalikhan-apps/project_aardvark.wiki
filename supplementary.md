@@ -3,7 +3,7 @@
 This page contains a link to all supplementary meeting documents as shown below.
 <br><br>
 
-The default document template for the meetings is: **[Default Template](/uploads/1102d31a4d9f3468e002e8b20c0c5dfc/supplementary_meeting_template.docx)**
+The default document template for the meetings is: **[Default Template](assets/supplementary_meeting_template.docx)**
 <br><br>
 
 ## First Sprint Supplementary Meeting:

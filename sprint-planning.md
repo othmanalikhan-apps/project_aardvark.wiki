@@ -3,7 +3,7 @@
 This page contains a link to all sprint planning documents as shown below.
 <br><br>
 
-The default document template for the meetings is: **[Default Template](/uploads/f8feaa1a441c81a488972915e53ec13e/sprint_planning_template.docx)**
+The default document template for the meetings is: **[Default Template](assets/sprint_planning_template.docx)**
 <br><br>
 
 ## First Sprint Planning Meetings:

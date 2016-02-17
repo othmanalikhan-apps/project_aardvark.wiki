@@ -3,7 +3,7 @@
 This page contains a link to all sprint review documents as shown below.
 <br><br>
 
-The default document template for the meetings is: **[Default Template](/uploads/970c34365108d5dca9e68bbd0d52dea5/sprint_review_template.docx)**
+The default document template for the meetings is: **[Default Template](assets/sprint_review_template.docx)**
 <br><br>
 
 ## First Sprint Review Meetings:

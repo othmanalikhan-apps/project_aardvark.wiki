@@ -4,5 +4,5 @@ The diagram below illustrates the wiki sitemap (which was generated in Lucid Cha
 <br><br>
 
 <p align="center">
-	<img style="float: middle;"src="/uploads/9a99b31b47a79ae6fdf0d56d181eeff2/wiki_page_structure.png">
+	<img style="float: middle;"src="assets/wiki_page_structure.png">
 </p>

@@ -3,7 +3,7 @@
 Welcome to the home page of Team Aardvark.
 <br><br>
 
-The wiki is essentially divided into four main sections, with a link to each section below:
+The wiki is essentially divided into three main sections, with a link to each section below:
 <br><br>
 
 ## Sections:

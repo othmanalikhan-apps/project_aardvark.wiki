@@ -6,7 +6,7 @@ This section contains documents related to code. So that would cover documents a
 ## Sections:
 <br>
 
-1. [GUI Prototypes](gui-prototype)
+1. [GUI Prototypes](gui-prototypes)
 <br><br>
 
 2. [UML Diagram](uml-diagram)

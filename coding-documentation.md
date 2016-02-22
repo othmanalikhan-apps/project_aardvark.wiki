@@ -14,3 +14,6 @@ This section contains documents related to code. So that would cover documents a
 
 3. [Coding Conventions](coding-conventions)
 <br><br>
+
+---
+<img align="middle" src="assets/coding_documentation.png">

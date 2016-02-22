@@ -12,15 +12,12 @@ below,
 `git config --global user.email "username@leeds.ac.uk"`
 <br>
 
-After doing so, now clone (download) the team respository into your location 
-machine,
+After doing so, now clone (download) the team respository into your location machine,
 
 `git clone https://gitlab.com/comp2541/aardvark.git`
 
 <br>
-<p align="center">
-	<img style="float: middle;"src="http://www.barryovereem.com/wp-content/uploads/scrumaster.png">
-</p>
+<img align="middle" src="http://www.barryovereem.com/wp-content/uploads/scrumaster.png">
 
 <br><br>
 # Contacts

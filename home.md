@@ -9,14 +9,14 @@ The wiki is essentially divided into four main sections, with a link to each sec
 ## Sections:
 <br>
 
-1. [Wiki SiteMap](wiki-sitemap)
+1. [Scrum Artifacts](scrum-artifacts)
 <br><br>
 
-2. [Scrum Artifacts](scrum-artifacts)
+2. [Coding Documentation](coding-documentation)
 <br><br>
 
-3. [Coding Documentation](coding-documentation)
+3. [Meetings](meetings)
 <br><br>
 
-4. [Meetings](meetings)
-<br><br>
+---
+<img align="middle" src="assets/home.png">

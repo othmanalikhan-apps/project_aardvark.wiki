@@ -5,3 +5,6 @@ This section contains the project management documents (Scrum artifacts) which w
 
 The following link is to the excel file: [Scrum Artifacts](assets/backlogs_and_burndown_chart.xlsx)
 <br><br>
+
+---
+<img align="middle" src="assets/scrum_artifacts.png">

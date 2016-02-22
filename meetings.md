@@ -17,3 +17,7 @@ This section contains documents related to project meetings.
 
 4. [Supplementary](supplementary)
 <br><br>
+
+
+---
+<img align="middle" src="assets/meetings.png">

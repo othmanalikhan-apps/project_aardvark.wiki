@@ -20,4 +20,4 @@ This section contains documents related to project meetings.
 
 
 ---
-<img align="middle" src="assets/meetings.png">
+<img align="middle" src="assets/sitemap/meetings.png">

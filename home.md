@@ -19,4 +19,4 @@ The wiki is essentially divided into three main sections, with a link to each se
 <br><br>
 
 ---
-<img align="middle" src="assets/home.png">
+<img align="middle" src="assets/sitemap/home.png">

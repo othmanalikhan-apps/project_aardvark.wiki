@@ -23,6 +23,3 @@ Apart from the coding conventions, so that everyone could have access to the sam
 
 5. [Sublime Text, version 2.0.2](http://www.sublimetext.com/2)
 <br><br>
-
-6. [INSERT DATABASE TOOL HERE PAM](code-documentation)
-<br><br>

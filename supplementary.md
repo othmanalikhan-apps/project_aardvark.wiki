@@ -20,7 +20,7 @@ The default document template for the meetings is: **[Default Template](assets/t
 <br><br>
 
 
-## Second Sprint Supplementary Meetings:
+## Third Sprint Supplementary Meetings:
 <br>
 
 1. **None**

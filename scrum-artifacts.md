@@ -7,4 +7,3 @@ The following link is to the excel file: [Scrum Artifacts](assets/backlogs_and_b
 <br><br>
 
 ---
-<img align="middle" src="assets/sitemap/scrum_artifacts.png">

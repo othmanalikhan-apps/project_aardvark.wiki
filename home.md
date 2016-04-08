@@ -1,8 +1,10 @@
 # Team Aardvark--Restaurant Booking And Billing System
 
+<br><br>
 <p align="center">
   <img align="middle" width=500 src="assets/logo.png">
 </p>
+<br><br>
 
 A ***grand welcome*** to the home page of Team Aardvark, where **science** is the way to glory.
 <br><br>

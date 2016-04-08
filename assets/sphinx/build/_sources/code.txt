@@ -1,8 +1,0 @@
-Auto Generated Documentation
-=====================================================
-Why you do this to me?
-
-.. automodule:: client
-    :members:
-
-This is **but** a tragic page.

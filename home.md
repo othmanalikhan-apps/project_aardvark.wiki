@@ -23,10 +23,9 @@ For more details about the project, potentially navigating through the four main
 | [Othman Ali Khan](https://gitlab.com/u/sc14omsa)  | sc14omsa@leeds.ac.uk |  07472440699 |
 | [Pam Iwalewa](https://gitlab.com/u/sc13pi)        | sc13pi@leeds.ac.uk   |  07472440699 |
 | [Taiwo Kareem](https://gitlab.com/u/sc14tsk)      | sc14tsk@leeds.ac.uk  |  07472440699 |
+<br><br>
 
-
-
-## Sections:
+# Sections:
 <br>
 
 1. [Scrum Artifacts](scrum-artifacts)

@@ -6,13 +6,16 @@ This section contains documents related to code. So that would cover documents a
 ## Sections:
 <br>
 
-1. [GUI Prototypes](gui-prototypes)
+1. [Coding Conventions](coding-conventions)
 <br><br>
 
 2. [UML Diagram](uml-diagram)
 <br><br>
 
-3. [Coding Conventions](coding-conventions)
+3. [GUI Prototypes](gui-prototypes)
+<br><br>
+
+4. [Testing](testing)
 <br><br>
 
 ---

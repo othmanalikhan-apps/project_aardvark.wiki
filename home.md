@@ -12,7 +12,7 @@ A ***grand welcome*** to the home page of Team Aardvark, where **science** is th
 The project entailed development of a simple restaurant table booking and billing system. The implementation used is purely Python based. Also, both the client and server are desktop based.
 <br><br>
 
-For more details about the project, potentially navigating through the four main sections of the wiki might help (links to each section at the end of this page).
+For more details about the project, potentially navigating through the four main sections of the wiki might help (links and **sitemap** to each section at the end of this page).
 <br><br>
 
 # Contacts
@@ -28,13 +28,16 @@ For more details about the project, potentially navigating through the four main
 # Sections:
 <br>
 
-1. [Scrum Artifacts](scrum-artifacts)
+1. [Meetings](meetings)
 <br><br>
 
 2. [Coding Documentation](coding-documentation)
 <br><br>
 
-3. [Meetings](meetings)
+3. [Scrum Artifacts](scrum-artifacts)
+<br><br>
+
+4. [References](references)
 <br><br>
 
 ---

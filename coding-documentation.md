@@ -18,5 +18,8 @@ This section contains documents related to code. So that would cover documents a
 4. [Testing](testing)
 <br><br>
 
+5. [User Documentation](user-documentation)
+<br><br>
+
 ---
 <img align="middle" src="assets/sitemap/coding_documentation.png">

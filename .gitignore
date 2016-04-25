@@ -8,3 +8,9 @@
 ~*.*
 out
 gen
+
+# Vim files
+*.*~
+
+# Folder that contains meetings notes in .docx format
+meetings_original 

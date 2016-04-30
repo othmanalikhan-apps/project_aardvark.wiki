@@ -23,5 +23,5 @@ The default document template for the meetings is: [pdf](assets/meetings/templat
 ## Third Sprint Planning Meeting:
 <br>
 
-1. 08-03-2016: [pdf](assets/meetings/sprint3/planning_1.pdf), [docx](assets/meetings/sprint3/planning_1.docx)
+1. 08-03-2016: [pdf](assets/meetings/sprint3/planning_1.pdf), [docx](assets/meetings/sprint3/planning_1.docx); 17-03-2016: [pdf](assets/meetings/sprint3/planning_2.pdf), [docx](assets/meetings/sprint3/planning_2.docx)
 <br><br>

@@ -3,4 +3,4 @@
 The diagram below illustrates the UML class diagram of the server-client code (generated through Lucid Chart):
 <br><br>
 
-<img align="middle" src="assets/uml_class_diagram.png">
+<img align="middle" src="assets/images/uml_class_diagram.png">

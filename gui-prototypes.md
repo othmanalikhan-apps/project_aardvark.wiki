@@ -23,6 +23,6 @@ This section contains the GUI prototypes. Each prototype is done on Lucid Chart 
 
 
 ---
-<img align="middle" src="assets/sitemap/gui_prototypes.png">
+<img align="middle" src="assets/images/sitemap/gui_prototypes.png">
 
 

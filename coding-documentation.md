@@ -22,4 +22,4 @@ This section contains documents related to code. So that would cover documents a
 <br><br>
 
 ---
-<img align="middle" src="assets/sitemap/coding_documentation.png">
+<img align="middle" src="assets/images/sitemap/coding_documentation.png">

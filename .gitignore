@@ -11,6 +11,7 @@ gen
 
 # Vim files
 *.*~
+*.swp
 
 # Folder that contains meetings notes in .docx format
 docx_files

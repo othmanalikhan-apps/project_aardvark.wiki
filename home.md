@@ -2,7 +2,7 @@
 
 <br><br>
 <p align="center">
-  <img align="middle" width=500 src="assets/logo.png">
+  <img align="middle" width=500 src="assets/images/logo.png">
 </p>
 <br><br>
 
@@ -41,4 +41,4 @@ For more details about the project, potentially navigating through the four main
 <br><br>
 
 ---
-<img align="middle" src="assets/sitemap/home.png">
+<img align="middle" src="assets/images/sitemap/home.png">

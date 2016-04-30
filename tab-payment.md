@@ -4,8 +4,8 @@ The prototypes for the client GUI interface were developed in Lucid Chart. For c
 <br><br>
 
 - - -
-<img align="middle" src="assets/gui_prototypes/payment_tab_1.png">
+<img align="middle" src="assets/images/gui_prototypes/payment_tab_1.png">
 <br><br>
 - - -
-<img align="middle" src="assets/gui_prototypes/payment_tab_2.png">
+<img align="middle" src="assets/images/gui_prototypes/payment_tab_2.png">
 <br><br>

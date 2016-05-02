@@ -30,8 +30,5 @@ The default document template for the meetings is: [pdf](assets/meetings/templat
 ## Third Sprint Status Meetings:
 <br>
 
-1. 13-03-2016: [pdf](assets/meetings/sprint3/status_1.pdf), [docx](assets/meetings/sprint3/status_1.docx)
-<br><br>
-
-2. 16-03-2016: [pdf](assets/meetings/sprint3/status_2.pdf), [docx](assets/meetings/sprint3/status_2.docx)
+1. 02-05-2016: [pdf](assets/meetings/sprint3/status_1.pdf), [docx](assets/meetings/sprint3/status_1.docx)
 <br><br>
